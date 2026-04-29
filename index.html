@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eshwar Sai Goud Panjala| Professional Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Eshwar Sai Goud Panjala, a passionate Web Developer and Student specializing in modern, user-centric digital experiences.">
+
+    <!-- SEO Meta Tags -->
+    <meta property="og:title" content="Eshwar Sai Goud Panjala | Professional Portfolio">
+    <meta property="og:description" content="Explore my projects, skills, and journey in web development.">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CUSTOM CURSOR -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-logo">
+            <span class="nav-init">ESG.</span>
+            <img src="profile.jpg" alt="Avatar" class="nav-avatar">
+        </div>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#certificates">Hall of Certificates</a>
+            <a href="#contact">Contact</a>
+            <button id="themeToggle" aria-label="Toggle Theme">🌙</button>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header id="home" class="hero">
+        <div class="hero-container">
+            <div class="profile-wrapper hidden">
+                <img src="profile.jpg" alt="Eshwar Sai Goud Panjala" class="profile">
+            </div>
+            <div class="hero-content">
+                <h1 class="hidden" style="margin: 0;">Eshwar Sai</h1>
+                <h1 class="hidden" style="margin: 0;">Goud Panjala</h1>
+                <div class="role hidden">Full stack Developer</div>
+                <p class="hidden">Sophomore year student at Aurora Deemed To Be University🎓 || Computer Science
+                    Engineering with AI & ML || Intern - Pinnacle Labs PVT LTD || Projects, Hackathons = Real Learning.
+                </p>
+                <div class="hero-btns hidden">
+                    <a href="#projects" class="btn primary-btn">View My Work</a>
+                    <div class="hero-socials">
+                        <a href="https://github.com" target="_blank" title="GitHub">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7a3.37 3.37 0 0 0-.94 2.58V22">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/eshwar17/" target="_blank" title="LinkedIn">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                </path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                        <a href="#" title="Terminal">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="4 17 10 11 4 5"></polyline>
+                                <line x1="12" y1="19" x2="20" y2="19"></line>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+        <div class="about-container">
+            <div class="about-img-wrapper hidden">
+                <img src="about.png" alt="Eshwar collaborating" class="about-img">
+            </div>
+            <div class="about-text hidden">
+                <h2 style="font-size: 4rem; background: linear-gradient(to right, #4facfe, #a855f7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 25px; margin-top: 0;">The Story</h2>
+                <p>
+                    My journey into technology started with curiosity and a passion to understand how software solves real-world problems. What began with learning programming fundamentals has grown into building projects, exploring AI concepts, and learning through hands-on experience.
+                </p>
+                <p>
+                    I enjoy working on projects and participating in hackathons because they push me to think creatively, solve problems, and turn ideas into practical solutions. These experiences have strengthened my problem-solving mindset and passion for innovation.
+                </p>
+                <p>
+                    With experience in programming, web development, and AI, I focus on building impactful solutions, continuously learning new technologies, and growing as a future software professional.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section">
+        <div class="section-header" style="text-align: left;">
+            <h2
+                style="font-size: 3.5rem; background: linear-gradient(to right, #4facfe, #00f2fe, #a855f7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 10px;">
+                Tools & Technologies</h2>
+            <p style="color: var(--text-secondary); font-size: 1.1rem;">Crafting solutions with a modern toolbelt.</p>
+        </div>
+        <div class="marquee">
+            <div class="marquee-content">
+                <!-- Set 1 -->
+                <div class="skill-item">
+                    <svg width="60" height="60" viewBox="0 0 24 24">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="#3776AB" />
+                        <path d="M12 3L4 6v6c0 5 8 8 8 8s8-3 8-8V6l-8-3z" fill="#FFD43B" opacity="0.3" />
+                    </svg>
+                    <span>Python</span>
+                </div>
+                <div class="skill-item">
+                    <svg width="60" height="60" viewBox="0 0 24 24" fill="#61DAFB">
+                        <path
+                            d="M12 21c-4.97 0-9-4.03-9-9s4.03-9 9-9 9 4.03 9 9-4.03 9-9 9zm0-16c-3.86 0-7 3.14-7 7s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7z" />
+                        <circle cx="12" cy="12" r="3.5" />
+                    </svg>
+                    <span>React.js</span>
+                </div>
+                <div class="skill-item">
+                    <svg width="60" height="60" viewBox="0 0 24 24" fill="#339933">
+                        <path d="M10 21.5l10-5.75v-11.5L10 10l-6.5-3.75v7.5L10 17.5z" />
+                    </svg>
+                    <span>Node.js</span>
+                </div>
+                <div class="skill-item">
+                    <svg width="60" height="60" viewBox="0 0 24 24">
+                        <defs>
+                            <linearGradient id="gemini-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#4facfe" />
+                                <stop offset="100%" style="stop-color:#00f2fe" />
+                            </linearGradient>
+                        </defs>
+                        <path d="M12 2L9.5 9.5 2 12l7.5 2.5L12 22l2.5-7.5L22 12l-7.5-2.5L12 2z"
+                            fill="url(#gemini-grad)" />
+                    </svg>
+                    <span>Gemini AI</span>
+                </div>
+                <div class="skill-item">
+                    <svg width="60" height="60" viewBox="0 0 24 24" fill="#F7DF1E">
+                        <path d="M3 3h18v18H3V3z" />
+                        <path d="M7 10v3h4v1H8v3h5v-5H9v-1h4v-3H7z" fill="#000" />
+                    </svg>
+                    <span>JavaScript</span>
+                </div>
+                <div class="skill-item">
+                    <svg width="60" height="60" viewBox="0 0 24 24" fill="#00758F">
+                        <path d="M4 7c0-2 4-3 8-3s8 1 8 3v2c0 2-4 3-8 3S4 11 4 9V7z" />
+                        <path d="M4 12c0 2 4 3 8 3s8-1 8-3v-2c0 2-4 3-8 3s-8-1-8-3v2z" />
+                        <path d="M4 17c0 2 4 3 8 3s8-1 8-3v-2c0 2-4 3-8 3s-8-1-8-3v2z" />
+                    </svg>
+                    <span>MySQL</span>
+                </div>
+                <div class="skill-item">
+                    <svg width="60" height="60" viewBox="0 0 24 24" fill="#007ACC">
+                        <path
+                            d="M23.5 17.5l-4-3.5L12 21l-8-7-3.5 3 11.5 7 11.5-7zM23.5 6.5l-11.5-7-11.5 7 3.5 3 8-7 7.5 7 4-3.5z" />
+                    </svg>
+                    <span>VS Code</span>
+                </div>
+                <div class="skill-item">
+                    <svg width="60" height="60" viewBox="0 0 24 24" fill="#E34F26">
+                        <path d="M12 2l10 10-10 10-10-10 10-10zM12 5l-7 7 7 7 7-7-7-7z" />
+                    </svg>
+                    <span>Git / GitHub</span>
+                </div>
+                <div class="skill-item">
+                    <svg width="60" height="60" viewBox="0 0 24 24" fill="#b1b1b1">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                    </svg>
+                    <span>C / C++</span>
+                </div>
+
+                <!-- Set 2 -->
+                <div class="skill-item">
+                    <svg width="60" height="60" viewBox="0 0 24 24">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="#3776AB" />
+                        <path d="M12 3L4 6v6c0 5 8 8 8 8s8-3 8-8V6l-8-3z" fill="#FFD43B" opacity="0.3" />
+                    </svg>
+                    <span>Python</span>
+                </div>
+                <div class="skill-item">
+                    <svg width="60" height="60" viewBox="0 0 24 24" fill="#61DAFB">
+                        <path
+                            d="M12 21c-4.97 0-9-4.03-9-9s4.03-9 9-9 9 4.03 9 9-4.03 9-9 9zm0-16c-3.86 0-7 3.14-7 7s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7z" />
+                        <circle cx="12" cy="12" r="3.5" />
+                    </svg>
+                    <span>React.js</span>
+                </div>
+                <div class="skill-item">
+                    <svg width="60" height="60" viewBox="0 0 24 24" fill="#339933">
+                        <path d="M10 21.5l10-5.75v-11.5L10 10l-6.5-3.75v7.5L10 17.5z" />
+                    </svg>
+                    <span>Node.js</span>
+                </div>
+                <div class="skill-item">
+                    <svg width="60" height="60" viewBox="0 0 24 24">
+                        <defs>
+                            <linearGradient id="gemini-grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#4facfe" />
+                                <stop offset="100%" style="stop-color:#00f2fe" />
+                            </linearGradient>
+                        </defs>
+                        <path d="M12 2L9.5 9.5 2 12l7.5 2.5L12 22l2.5-7.5L22 12l-7.5-2.5L12 2z"
+                            fill="url(#gemini-grad2)" />
+                    </svg>
+                    <span>Gemini AI</span>
+                </div>
+                <div class="skill-item">
+                    <svg width="60" height="60" viewBox="0 0 24 24" fill="#F7DF1E">
+                        <path d="M3 3h18v18H3V3z" />
+                        <path d="M7 10v3h4v1H8v3h5v-5H9v-1h4v-3H7z" fill="#000" />
+                    </svg>
+                    <span>JavaScript</span>
+                </div>
+                <div class="skill-item">
+                    <svg width="60" height="60" viewBox="0 0 24 24" fill="#00758F">
+                        <path d="M4 7c0-2 4-3 8-3s8 1 8 3v2c0 2-4 3-8 3S4 11 4 9V7z" />
+                        <path d="M4 12c0 2 4 3 8 3s8-1 8-3v-2c0 2-4 3-8 3s-8-1-8-3v2z" />
+                        <path d="M4 17c0 2 4 3 8 3s8-1 8-3v-2c0 2-4 3-8 3s-8-1-8-3v2z" />
+                    </svg>
+                    <span>MySQL</span>
+                </div>
+                <div class="skill-item">
+                    <svg width="60" height="60" viewBox="0 0 24 24" fill="#007ACC">
+                        <path
+                            d="M23.5 17.5l-4-3.5L12 21l-8-7-3.5 3 11.5 7 11.5-7zM23.5 6.5l-11.5-7-11.5 7 3.5 3 8-7 7.5 7 4-3.5z" />
+                    </svg>
+                    <span>VS Code</span>
+                </div>
+                <div class="skill-item">
+                    <svg width="60" height="60" viewBox="0 0 24 24" fill="#E34F26">
+                        <path d="M12 2l10 10-10 10-10-10 10-10zM12 5l-7 7 7 7 7-7-7-7z" />
+                    </svg>
+                    <span>Git / GitHub</span>
+                </div>
+                <div class="skill-item">
+                    <svg width="60" height="60" viewBox="0 0 24 24" fill="#b1b1b1">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                    </svg>
+                    <span>C / C++</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section id="experience" class="section">
+        <div class="section-header" style="text-align: left;">
+            <h2
+                style="font-size: 3.5rem; background: linear-gradient(to right, #a855f7, #ec4899); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 30px;">
+                Professional Experience</h2>
+        </div>
+
+        <div class="experience-container">
+            <!-- Experience 1 -->
+            <div class="exp-card hidden">
+                <div class="exp-line"></div>
+                <div class="exp-content">
+                    <div class="exp-header-top">
+                        <div class="exp-brand">
+                            <img src="pinnacle_logo.png" alt="Pinnacle Labs" class="exp-logo">
+                            <span class="exp-company-name">Pinnacle Labs PVT LTD</span>
+                        </div>
+                    </div>
+                    <div class="exp-main">
+                        <h3>C Programming Intern</h3>
+                    </div>
+                    <ul class="exp-bullet-points">
+                        <li>Focused on low-level system programming and algorithm efficiency using C.</li>
+                        <li>Developed GUI-based applications using Dev C++, mastering memory management.</li>
+                        <li>Implemented structured program design and debugging protocols for robust software.</li>
+                    </ul>
+                    <div class="exp-tags">
+                        <span class="tag">C Programming</span>
+                        <span class="tag">Dev C++</span>
+                        <span class="tag">GUI</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Experience 2 -->
+            <div class="exp-card hidden">
+                <div class="exp-line"></div>
+                <div class="exp-content">
+                    <div class="exp-header-top">
+                        <div class="exp-brand">
+                            <img src="pinnacle_logo.png" alt="Pinnacle Labs" class="exp-logo">
+                            <span class="exp-company-name">Pinnacle Labs PVT LTD</span>
+                        </div>
+                    </div>
+                    <div class="exp-main">
+                        <h3>Web Development Intern</h3>
+                    </div>
+                    <ul class="exp-bullet-points">
+                        <li>Crafted responsive and interactive user interfaces using HTML, CSS, and JavaScript.</li>
+                        <li>Integrated Python for backend logic, ensuring seamless data flow across platforms.</li>
+                        <li>Applied modern design principles to enhance user experience across multiple web projects.</li>
+                    </ul>
+                    <div class="exp-tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">Java Script</span>
+                        <span class="tag">Python</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Experience 3 -->
+            <div class="exp-card hidden">
+                <div class="exp-line"></div>
+                <div class="exp-content">
+                    <div class="exp-header-top">
+                        <div class="exp-brand">
+                            <img src="osmania_logo.png" alt="OU TBI" class="exp-logo">
+                            <span class="exp-company-name">Osmania Technology Business Incubator</span>
+                        </div>
+                    </div>
+                    <div class="exp-main">
+                        <h3>Web Development & Data Analytics Intern</h3>
+                    </div>
+                    <ul class="exp-bullet-points">
+                        <li>Leveraging advanced AI/ML research to build intelligent data-driven applications.</li>
+                        <li>Utilizing Gemini AI for natural language processing tasks and generative features.</li>
+                        <li>Designing user-focused analytics dashboards to visualize complex datasets.</li>
+                    </ul>
+                    <div class="exp-tags">
+                        <span class="tag">AI/ML Research</span>
+                        <span class="tag">Gemini AI</span>
+                        <span class="tag">Data Analytics</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section">
+        <div class="section-header" style="text-align: left; margin-bottom: 60px;">
+            <h2
+                style="font-size: 3.5rem; background: linear-gradient(to right, #4facfe, #00f2fe, #a855f7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 10px;">
+                Projects</h2>
+        </div>
+
+        <div class="featured-project-container hidden">
+            <div class="project-img-wrapper multi-img">
+                <img src="fuel_user.jpg" alt="Fuel On Call User App" class="project-img">
+                <img src="fuel_partner.jpg" alt="Fuel On Call Partner Console" class="project-img">
+            </div>
+            <div class="project-details">
+                <h3 class="project-main-title">Fuel On Call</h3>
+                
+                <p class="project-intro">
+                    Fuel On Call is an emergency fuel delivery platform focused on mobility and driver safety. 
+                    Stranded drivers can request immediate assistance through a real-time tracking interface, 
+                    ensuring they are never left alone on the road.
+                </p>
+
+                <ul class="exp-bullet-points">
+                    <li>Developed a cross-platform application enabling users to request emergency fuel delivery with live GPS location tracking.</li>
+                    <li>Integrated Google Maps API for high-precision routing and partner navigation.</li>
+                    <li>Built a robust backend with Node.js to manage real-time request streaming and Razorpay for secure payments.</li>
+                </ul>
+
+                <div class="exp-tags" style="margin-top: 25px;">
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">Google Maps</span>
+                    <span class="tag">Flutter</span>
+                    <span class="tag">Node.js</span>
+                    <span class="tag">Razorpay</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="featured-project-container hidden">
+            <div class="project-img-wrapper">
+                <img src="skillzy_project.png" alt="Skill Development System" class="project-img">
+            </div>
+            <div class="project-details">
+                <h3 class="project-main-title">Skill Development & Certification Tracking System</h3>
+                
+                <p class="project-intro">
+                    Skillzy is an AI-powered platform designed to streamline the management of professional skill development and official certifications. 
+                    The system provides personalized learning paths and automated tracking for workforce upskilling.
+                </p>
+
+                <ul class="exp-bullet-points">
+                    <li>Engineered an intelligent tracking system that monitors skill acquisition and certification validity using Python-based backend logic.</li>
+                    <li>Integrated Gemini AI and Zoro AI to provide personalized course recommendations based on user career goals and current skill gaps.</li>
+                    <li>Developed a responsive dashboard using JavaScript to visualize progress and manage digital credentials seamlessly.</li>
+                </ul>
+
+                <div class="exp-tags" style="margin-top: 25px;">
+                    <span class="tag">Gemini.ai</span>
+                    <span class="tag">Zoro.ai</span>
+                    <span class="tag">script.js</span>
+                    <span class="tag">Python</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="featured-project-container hidden">
+            <div class="project-img-wrapper">
+                <img src="moodtunes_project.png" alt="MoodTunes AI" class="project-img">
+            </div>
+            <div class="project-details">
+                <h3 class="project-main-title">Emotion Based Music Recommender</h3>
+                
+                <p class="project-intro">
+                    MoodTunes AI is an intelligent recommendation system that bridges the gap between emotional state and music discovery. 
+                    By using advanced emotion detection, the platform curates personalized soundtracks that resonate with the user's current feeling in real-time.
+                </p>
+
+                <ul class="exp-bullet-points">
+                    <li>Developed an Emotion-Based Music Recommender that suggests songs based on the user’s mood using machine learning and input-based emotion detection.</li>
+                    <li>Engineered a mapping system that translates recognized emotions into multi-language music categories (Telugu, Hindi, English) for personalized discovery.</li>
+                    <li>Enhanced understanding of recommendation systems and AI-based applications by integrating sentiment analysis and real-time user feedback loops.</li>
+                </ul>
+
+                <div class="exp-tags" style="margin-top: 25px;">
+                    <span class="tag">Lovable</span>
+                    <span class="tag">GPT</span>
+                    <span class="tag">Analytics</span>
+                    <span class="tag">Python</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="featured-project-container hidden">
+            <div class="project-img-wrapper">
+                <img src="fakenews_project.png" alt="Fake News Detection System" class="project-img">
+            </div>
+            <div class="project-details">
+                <h3 class="project-main-title">Fake News Detection System Using Python</h3>
+                
+                <p class="project-intro">
+                    The Fake News Detection System is a critical AI tool built to safeguard information integrity. 
+                    It leverages high-performance Machine Learning to analyze textual patterns and identify deceptive content in digital media.
+                </p>
+
+                <ul class="exp-bullet-points">
+                    <li>Developed a Fake News Detection System using Python that classifies news articles as real or fake using machine learning and NLP techniques.</li>
+                    <li>Implemented a robust pipeline involving text preprocessing, feature extraction, and high-accuracy model training.</li>
+                    <li>Gained hands-on experience in machine learning architectures and real-world data analysis to handle large-scale information verification.</li>
+                </ul>
+
+                <div class="exp-tags" style="margin-top: 25px;">
+                    <span class="tag">Python</span>
+                    <span class="tag">IDLE</span>
+                    <span class="tag">Gemini AI</span>
+                    <span class="tag">Git</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HALL OF CERTIFICATES SECTION -->
+    <section id="certificates" class="section">
+        <div class="section-header" style="text-align: left; margin-bottom: 60px;">
+            <h2 style="font-size: 3.5rem; background: linear-gradient(to right, #a855f7, #ec4899); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 10px;">
+                Hall of Certificates</h2>
+            <p style="color: var(--text-secondary); font-size: 1.1rem;">A collection of my validated technical and professional achievements.</p>
+        </div>
+
+        <div class="marquee-reverse">
+            <div class="marquee-content-reverse">
+                <!-- Cert 1: Cybersecurity -->
+                <div class="cert-card">
+                    <div class="cert-info">
+                        <span class="cert-issuer">Commonwealth Bank</span>
+                        <h4>Intro to Cybersecurity</h4>
+                        <p>Simulated incident response and pen-testing.</p>
+                    </div>
+                    <div class="cert-thumb-wrapper">
+                        <img src="cert_cyber.png" alt="Cybersecurity" class="cert-thumb">
+                    </div>
+                </div>
+
+                <!-- Cert 2: Deloitte -->
+                <div class="cert-card">
+                    <div class="cert-info">
+                        <span class="cert-issuer">Deloitte</span>
+                        <h4>Technology Simulation</h4>
+                        <p>Software coding and professional workflows.</p>
+                    </div>
+                    <div class="cert-thumb-wrapper">
+                        <img src="cert_deloitte.png" alt="Deloitte" class="cert-thumb">
+                    </div>
+                </div>
+
+                <!-- Cert 3: Wadhwani -->
+                <div class="cert-card">
+                    <div class="cert-info">
+                        <span class="cert-issuer">Wadhwani Foundation</span>
+                        <h4>Ignite India Program</h4>
+                        <p>42 hours of entrepreneurship and modeling.</p>
+                    </div>
+                    <div class="cert-thumb-wrapper">
+                        <img src="cert_wadhwani.png" alt="Ignite India" class="cert-thumb">
+                    </div>
+                </div>
+
+                <!-- Cert 4: Simplilearn -->
+                <div class="cert-card">
+                    <div class="cert-info">
+                        <span class="cert-issuer">Simplilearn</span>
+                        <h4>Gen AI Literacy</h4>
+                        <p>Foundations of Generative AI technology.</p>
+                    </div>
+                    <div class="cert-thumb-wrapper">
+                        <img src="cert_simplilearn.png" alt="Simplilearn" class="cert-thumb">
+                    </div>
+                </div>
+
+                <!-- Cert 5: Innomatics -->
+                <div class="cert-card">
+                    <div class="cert-info">
+                        <span class="cert-issuer">Innomatics Labs</span>
+                        <h4>Resume Screening Tool</h4>
+                        <p>Built with LangChain and AWS Bedrock.</p>
+                    </div>
+                    <div class="cert-thumb-wrapper">
+                        <img src="cert_innomatics.png" alt="Innomatics" class="cert-thumb">
+                    </div>
+                </div>
+
+                <!-- Cert 6: Speaking -->
+                <div class="cert-card">
+                    <div class="cert-info">
+                        <span class="cert-issuer">U. Washington</span>
+                        <h4>Public Speaking</h4>
+                        <p>4-course professional communication specialization.</p>
+                    </div>
+                    <div class="cert-thumb-wrapper">
+                        <img src="cert_speaking.png" alt="Public Speaking" class="cert-thumb">
+                    </div>
+                </div>
+
+                <!-- Cert 7: Energy -->
+                <div class="cert-card">
+                    <div class="cert-info">
+                        <span class="cert-issuer">Energy Swaraj Foundation</span>
+                        <h4>Energy Literacy</h4>
+                        <p>Module-based training on climate and solar.</p>
+                    </div>
+                    <div class="cert-thumb-wrapper">
+                        <img src="cert_energy.png" alt="Energy Literacy" class="cert-thumb">
+                    </div>
+                </div>
+
+                <!-- Cert 8: Python MS -->
+                <div class="cert-card">
+                    <div class="cert-info">
+                        <span class="cert-issuer">Microsoft / Skill India</span>
+                        <h4>Python Programming</h4>
+                        <p>40-hour comprehensive Python curriculum.</p>
+                    </div>
+                    <div class="cert-thumb-wrapper">
+                        <img src="cert_python_ms.png" alt="Python Microsoft" class="cert-thumb">
+                    </div>
+                </div>
+
+                <!-- Cert 9: T-Hub -->
+                <div class="cert-card">
+                    <div class="cert-info">
+                        <span class="cert-issuer">MentorX / T-Hub</span>
+                        <h4>AI/ML Workshop</h4>
+                        <p>Advanced success workshop at T-Hub Hyderabad.</p>
+                    </div>
+                    <div class="cert-thumb-wrapper">
+                        <img src="cert_tHub.jpg" alt="T-Hub Workshop" class="cert-thumb">
+                    </div>
+                </div>
+                
+                <!-- DUPLICATES FOR SEAMLESS LOOP -->
+                <div class="cert-card"><div class="cert-info"><span class="cert-issuer">Commonwealth Bank</span><h4>Intro to Cybersecurity</h4><p>Simulated incident response and pen-testing.</p></div><div class="cert-thumb-wrapper"><img src="cert_cyber.png" class="cert-thumb"></div></div>
+                <div class="cert-card"><div class="cert-info"><span class="cert-issuer">Deloitte</span><h4>Technology Simulation</h4><p>Software coding and professional workflows.</p></div><div class="cert-thumb-wrapper"><img src="cert_deloitte.png" class="cert-thumb"></div></div>
+                <div class="cert-card"><div class="cert-info"><span class="cert-issuer">Wadhwani Foundation</span><h4>Ignite India Program</h4><p>42 hours of entrepreneurship and modeling.</p></div><div class="cert-thumb-wrapper"><img src="cert_wadhwani.png" class="cert-thumb"></div></div>
+                <div class="cert-card"><div class="cert-info"><span class="cert-issuer">Simplilearn</span><h4>Gen AI Literacy</h4><p>Foundations of Generative AI technology.</p></div><div class="cert-thumb-wrapper"><img src="cert_simplilearn.png" class="cert-thumb"></div></div>
+                <div class="cert-card"><div class="cert-info"><span class="cert-issuer">Innomatics Labs</span><h4>Resume Screening Tool</h4><p>Built with LangChain and AWS Bedrock.</p></div><div class="cert-thumb-wrapper"><img src="cert_innomatics.png" class="cert-thumb"></div></div>
+                <div class="cert-card"><div class="cert-info"><span class="cert-issuer">U. Washington</span><h4>Public Speaking</h4><p>4-course professional communication specialization.</p></div><div class="cert-thumb-wrapper"><img src="cert_speaking.png" class="cert-thumb"></div></div>
+                <div class="cert-card"><div class="cert-info"><span class="cert-issuer">Energy Swaraj Foundation</span><h4>Energy Literacy</h4><p>Module-based training on climate and solar.</p></div><div class="cert-thumb-wrapper"><img src="cert_energy.png" class="cert-thumb"></div></div>
+                <div class="cert-card"><div class="cert-info"><span class="cert-issuer">Microsoft / Skill India</span><h4>Python Programming</h4><p>40-hour comprehensive Python curriculum.</p></div><div class="cert-thumb-wrapper"><img src="cert_python_ms.png" class="cert-thumb"></div></div>
+                <div class="cert-card"><div class="cert-info"><span class="cert-issuer">MentorX / T-Hub</span><h4>AI/ML Workshop</h4><p>Advanced success workshop at T-Hub Hyderabad.</p></div><div class="cert-thumb-wrapper"><img src="cert_tHub.jpg" class="cert-thumb"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section">
+        <div class="contact-grid-wrapper hidden">
+            <div class="contact-left">
+                <h2 class="contact-title">Let's build something <br><span class="impact-text">impactful.</span></h2>
+                <p class="contact-subtitle">Have a project in mind? Or just want to say hi? I'm always open to discussing new opportunities and bold ideas.</p>
+                
+                <div class="contact-method-list">
+                    <div class="contact-method">
+                        <div class="method-icon">✉️</div>
+                        <a href="mailto:eshwarsaigoud.panjala@aurora.edu.in" class="method-link">eshwarsaigoud.panjala@aurora.edu.in</a>
+                    </div>
+                    <div class="contact-method">
+                        <div class="method-icon">in</div>
+                        <a href="https://www.linkedin.com/in/eshwar17/" target="_blank" class="method-link">linkedin.com/in/eshwar17</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-right">
+                <form class="contact-form">
+                    <div class="contact-inputs">
+                        <input type="text" placeholder="Full Name" class="contact-input">
+                        <input type="email" placeholder="Email Address" class="contact-input">
+                    </div>
+                    <textarea placeholder="Your Message" class="contact-textarea" rows="6"></textarea>
+                    <button type="submit" class="contact-submit">Send Message ></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- POPUP MODAL -->
+    <div id="popup" class="popup">
+        <div class="popup-content">
+            <span class="close" id="closeBtn">&times;</span>
+            <div id="popupBody">
+                <h2 id="popupTitle" style="margin-bottom: 20px;"></h2>
+                <p id="popupDesc" style="color: var(--text-secondary); line-height: 1.8; margin-bottom: 30px;"></p>
+                <div id="projectLinks"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FAB -->
+    <div class="fab" id="fab">✨</div>
+
+    <!-- AI CHAT WINDOW -->
+    <div id="aiChat" class="ai-chat-window">
+        <div class="ai-chat-header">
+            <div class="header-info">
+                <div class="ai-avatar">✨</div>
+                <div>
+                    <h4>Ask My Portfolio</h4>
+                    <span class="status">Online</span>
+                </div>
+            </div>
+            <span class="close-chat" id="closeChat">&times;</span>
+        </div>
+        <div class="ai-chat-messages" id="chatMessages">
+            <div class="msg ai-msg">
+                Hi! I'm Eshwar's AI assistant. Ask me anything about his skills or projects!
+            </div>
+        </div>
+        <div class="ai-chat-input">
+            <input type="text" id="chatInput" placeholder="Ask me about my tech stack...">
+            <button id="sendChat">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M22 2L11 13" stroke="white" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="white" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
